@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pangeaitsolutions provides industry-grade, customizable SaaS software suites for retail, logistics, finance, healthcare, and businesses of every size. Streamline your operations today.">
+  <title>Pangeaitsolutions | Unified SaaS Solutions for Every Business Scale</title>
+  
+  <!-- Styling Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Minimalist Background Grid -->
+  <div class="bg-ambient">
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header id="header">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#" class="logo" id="nav-logo">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="14" stroke="var(--text-main)" stroke-width="2" />
+          <path d="M12 16C12 13.7909 13.7909 12 16 12C18.2091 12 20 13.7909 20 16" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" />
+          <path d="M9 20C9 16.134 12.134 13 16 13C19.866 13 23 16.134 23 20" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" />
+          <circle cx="16" cy="16" r="2.5" fill="var(--text-main)" />
+        </svg>
+        <span>Pangea<span style="color: var(--secondary); font-style: italic;">it</span>solutions</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links">
+        <li><a href="#about">Features</a></li>
+        <li><a href="#products">SaaS Suite</a></li>
+        <li><a href="#wizard">Stack Finder</a></li>
+        <li><a href="#calculator">Pricing</a></li>
+        <li><a href="#simulator">Live Demo</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-secondary btn-sm" id="btn-nav-demo">Book Demo</a>
+        <a href="#wizard" class="btn btn-primary btn-sm" id="btn-nav-wizard">Get Started</a>
+        
+        <!-- Mobile Hamburger Menu Button -->
+        <button class="menu-btn" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-drawer" style="position: fixed; top: 0; left: 100%; width: 100%; height: 100%; background: var(--bg-surface); z-index: 99; transition: var(--transition-smooth); display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 24px; border-left: 1px solid var(--text-main);">
+    <a href="#about" class="drawer-link" style="font-size: 1.3rem; text-decoration: none; color: var(--text-secondary); font-family: var(--font-serif); font-weight: 600;">Features</a>
+    <a href="#products" class="drawer-link" style="font-size: 1.3rem; text-decoration: none; color: var(--text-secondary); font-family: var(--font-serif); font-weight: 600;">SaaS Suite</a>
+    <a href="#wizard" class="drawer-link" style="font-size: 1.3rem; text-decoration: none; color: var(--text-secondary); font-family: var(--font-serif); font-weight: 600;">Stack Finder</a>
+    <a href="#calculator" class="drawer-link" style="font-size: 1.3rem; text-decoration: none; color: var(--text-secondary); font-family: var(--font-serif); font-weight: 600;">Pricing</a>
+    <a href="#simulator" class="drawer-link" style="font-size: 1.3rem; text-decoration: none; color: var(--text-secondary); font-family: var(--font-serif); font-weight: 600;">Live Demo</a>
+    <a href="#testimonials" class="drawer-link" style="font-size: 1.3rem; text-decoration: none; color: var(--text-secondary); font-family: var(--font-serif); font-weight: 600;">Reviews</a>
+    <a href="#contact" class="drawer-link" style="font-size: 1.3rem; text-decoration: none; color: var(--text-secondary); font-family: var(--font-serif); font-weight: 600;">Contact</a>
+    <div style="display: flex; flex-direction: column; width: 180px; gap: 12px; margin-top: 24px;">
+      <a href="#contact" class="btn btn-secondary drawer-link">Book Demo</a>
+      <a href="#wizard" class="btn btn-primary drawer-link">Get Started</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge reveal">Unified SaaS Infrastructure</span>
+        <h1 class="hero-title reveal">All-in-One <span class="text-editorial-italic">SaaS Engines</span> Built to Automate Workflows.</h1>
+        <p class="hero-description reveal">Pangeaitsolutions designs scalable, integrated cloud architectures. Connect customer engagement pipelines, operational supply chains, and accounting modules into a single, cohesive engine.</p>
+        <div class="hero-ctas reveal">
+          <a href="#wizard" class="btn btn-primary btn-lg" id="btn-hero-wizard">Find Your SaaS Stack</a>
+          <a href="#simulator" class="btn btn-secondary btn-lg" id="btn-hero-demo">Interactive Demo</a>
+        </div>
+      </div>
+      
+      <!-- Interactive Visual Mockup -->
+      <div class="hero-visual reveal">
+        <div class="mockup-container">
+          <div class="mockup-window">
+            <div class="mockup-header">
+              <span class="mockup-dot"></span>
+              <span class="mockup-dot"></span>
+              <span class="mockup-dot"></span>
+              <span style="margin-left: auto; font-size: 0.7rem; color: var(--text-muted); font-weight: 600; font-family: var(--font-sans);">pangea-dashboard.app</span>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-row">
+                <div class="mockup-card">
+                  <p>Monthly revenue</p>
+                  <div class="num">$48,250</div>
+                </div>
+                <div class="mockup-card">
+                  <p>Active Users</p>
+                  <div class="num">2,891</div>
+                </div>
+                <div class="mockup-card">
+                  <p>Efficiency</p>
+                  <div class="num" style="color: var(--success);">94.8%</div>
+                </div>
+              </div>
+              <div class="mockup-chart-container">
+                <div class="mockup-bar" style="height: 50%;"></div>
+                <div class="mockup-bar" style="height: 75%;"></div>
+                <div class="mockup-bar" style="height: 65%;"></div>
+                <div class="mockup-bar" style="height: 90%;"></div>
+                <div class="mockup-bar" style="height: 80%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Features / About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Engineered for Scale</span>
+        <h2>Why Businesses <span class="text-editorial-italic">Choose</span> Pangea</h2>
+        <p>We eliminate operational fragmentation. Our systems are built natively to sync data instantly, removing system friction.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+        <!-- Card 1 -->
+        <div class="glass-card bento-card reveal">
+          <div class="product-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 style="margin-bottom: 8px;">Unified API Architecture</h3>
+          <p>Every modular engine operates on the centralized Pangea Core API, keeping customer, logistics, and ledger databases aligned.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card bento-card reveal" style="transition-delay: 0.08s;">
+          <div class="product-icon" style="color: var(--secondary);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 style="margin-bottom: 8px;">Simplified Operations</h3>
+          <p>Skip expensive consulting agreements. Our self-serve systems activate in hours, utilizing visual migration flows.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card bento-card reveal" style="transition-delay: 0.16s;">
+          <div class="product-icon" style="color: var(--accent);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h3 style="margin-bottom: 8px;">Flexible Scalability</h3>
+          <p>Designed for growth. Scale user capacities, enable advanced security, and add operational scopes with direct sliders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive SaaS Suite Explorer -->
+  <section id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-secondary">Explore Products</span>
+        <h2>Integrated SaaS <span class="text-editorial-italic">Engines</span></h2>
+        <p>Explore software tailored for sales pipelines, automated ledger entries, fleet supply chains, and enterprise compliance audits.</p>
+      </div>
+
+      <!-- Categories Filter Tabs -->
+      <div class="explorer-tabs-container reveal">
+        <ul class="explorer-tabs" id="explorer-category-tabs">
+          <li><button class="tab-btn active" data-category="all">All Engines</button></li>
+          <li><button class="tab-btn" data-category="retail">Retail & E-comm</button></li>
+          <li><button class="tab-btn" data-category="operations">Operations & ERP</button></li>
+          <li><button class="tab-btn" data-category="finance">Finance & Banking</button></li>
+          <li><button class="tab-btn" data-category="services">Professional Services</button></li>
+        </ul>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="explorer-grid" id="explorer-products-grid">
+        
+        <!-- Pangea CRM -->
+        <div class="glass-card bento-card product-card reveal" data-categories="retail services" id="prod-crm">
+          <div class="card-top">
+            <div class="product-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Pangea CRM</h3>
+            <p>Accelerate customer pipelines. Manage leads, track customer timelines, automate ticket support, and trigger marketing flows from one dashboard.</p>
+            <ul class="product-features">
+              <li>Algorithmic Lead Prioritization</li>
+              <li>Omnichannel Communications Portal</li>
+              <li>Visual Deal & Funnel Tracking</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="badge" style="font-size: 0.65rem;">From $24/mo</span>
+            <a href="#wizard" class="btn btn-secondary btn-sm select-product-btn" data-product="crm">Add to Stack</a>
+          </div>
+        </div>
+
+        <!-- Pangea Ledger -->
+        <div class="glass-card bento-card product-card teal-accent reveal" data-categories="finance services" id="prod-ledger" style="transition-delay: 0.08s;">
+          <div class="card-top">
+            <div class="product-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"/><line x1="12" y1="4" x2="12" y2="20"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+            </div>
+            <h3>Pangea Ledger</h3>
+            <p>Automate operational bookkeeping. Synchronize corporate accounts, handle payroll, issue billing files, and structure localized compliance reports.</p>
+            <ul class="product-features">
+              <li>Automated Accounts Reconciliation</li>
+              <li>Multi-currency ledger entries</li>
+              <li>Integrated Expense Claims Portal</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="badge badge-secondary" style="font-size: 0.65rem;">From $39/mo</span>
+            <a href="#wizard" class="btn btn-secondary btn-sm select-product-btn" data-product="ledger">Add to Stack</a>
+          </div>
+        </div>
+
+        <!-- Pangea Flow ERP -->
+        <div class="glass-card bento-card product-card purple-accent reveal" data-categories="operations retail" id="prod-flow" style="transition-delay: 0.16s;">
+          <div class="card-top">
+            <div class="product-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Pangea Flow (ERP)</h3>
+            <p>Manage physical supply chains. Monitor supplier catalogs, track warehouse shelves, optimize distribution routing, and report processing speeds.</p>
+            <ul class="product-features">
+              <li>Dynamic restock trigger alerts</li>
+              <li>Consolidated logistics routing</li>
+              <li>Multi-site supply live tracking</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="badge badge-accent" style="font-size: 0.65rem;">From $89/mo</span>
+            <a href="#wizard" class="btn btn-secondary btn-sm select-product-btn" data-product="flow">Add to Stack</a>
+          </div>
+        </div>
+
+        <!-- Pangea Insight BI -->
+        <div class="glass-card bento-card product-card reveal" data-categories="retail finance operations services" id="prod-insight">
+          <div class="card-top">
+            <div class="product-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>Pangea Insight (BI)</h3>
+            <p>Consolidate operational metrics. Aggregate logs from all connected Pangea software to compile clean, shareable analytical reports.</p>
+            <ul class="product-features">
+              <li>Dynamic visual report builder</li>
+              <li>Predictive trend alerts</li>
+              <li>Automated reporting digests</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="badge" style="font-size: 0.65rem;">From $49/mo</span>
+            <a href="#wizard" class="btn btn-secondary btn-sm select-product-btn" data-product="insight">Add to Stack</a>
+          </div>
+        </div>
+
+        <!-- Pangea Staff HR -->
+        <div class="glass-card bento-card product-card teal-accent reveal" data-categories="services" id="prod-staff" style="transition-delay: 0.08s;">
+          <div class="card-top">
+            <div class="product-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Pangea Staff (HR)</h3>
+            <p>Modern internal employee workspace. Setup workforce profile catalogs, track shifts, allocate vacation pools, and review performance timelines.</p>
+            <ul class="product-features">
+              <li>Self-serve profile management</li>
+              <li>Timecard & shift scheduling</li>
+              <li>Performance milestones log</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="badge badge-secondary" style="font-size: 0.65rem;">From $19/mo</span>
+            <a href="#wizard" class="btn btn-secondary btn-sm select-product-btn" data-product="staff">Add to Stack</a>
+          </div>
+        </div>
+
+        <!-- Pangea Shield -->
+        <div class="glass-card bento-card product-card purple-accent reveal" data-categories="finance operations" id="prod-shield" style="transition-delay: 0.16s;">
+          <div class="card-top">
+            <div class="product-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Pangea Shield</h3>
+            <p>Granular compliance logs and security controls. Configure Single Sign-On policies, verify audit databases, and schedule backups.</p>
+            <ul class="product-features">
+              <li>Automated threat-mitigation scanning</li>
+              <li>Zero-trust file authorization</li>
+              <li>Encrypted cloud disaster recovery</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span class="badge badge-accent" style="font-size: 0.65rem;">From $99/mo</span>
+            <a href="#wizard" class="btn btn-secondary btn-sm select-product-btn" data-product="shield">Add to Stack</a>
+          </div>
+        </div>
+
+        <!-- Pangea TaskManager -->
+        <div class="glass-card bento-card product-card reveal" data-categories="services operations retail" id="prod-taskmanager" style="transition-delay: 0.24s;">
+          <div class="card-top">
+            <div class="product-icon" style="color: var(--secondary);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3>Pangea TaskManager</h3>
+            <p>Supercharge project delivery and task operations. Centralize boards, delegate tasks, log updates, and track client request tickets.</p>
+            <ul class="product-features">
+              <li>Interactive Gantt & Kanban boards</li>
+              <li>Live client request ticket intakes</li>
+              <li>Real-time task status tracking</li>
+            </ul>
+          </div>
+          <div class="card-footer" style="gap: 8px; flex-wrap: wrap;">
+            <span class="badge" style="font-size: 0.65rem;">From $15/mo</span>
+            <div style="display: flex; gap: 8px;">
+              <a href="#wizard" class="btn btn-secondary btn-sm select-product-btn" data-product="taskmanager">Add to Stack</a>
+              <a href="https://taskmanager-beta-hazel.vercel.app/" target="_blank" class="btn btn-primary btn-sm" style="background-color: var(--secondary); border-color: var(--secondary); color: #fff; box-shadow: none;">Launch App</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Stack Finder Wizard -->
+  <section id="wizard" class="wizard-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-accent">Interactive Tool</span>
+        <h2>Stack Finder <span class="text-editorial-italic">Wizard</span></h2>
+        <p>Answer three questions to immediately review the recommended Pangea software modules for your organization.</p>
+      </div>
+
+      <!-- Main Wizard Widget -->
+      <div class="glass-card bento-card wizard-card reveal" id="wizard-card-root">
+        <!-- Progress Steps -->
+        <div class="wizard-header-steps">
+          <div class="step-indicator active" id="step-ind-1">
+            <span class="step-num">1</span>
+            <span>Industry</span>
+          </div>
+          <div class="step-indicator" id="step-ind-2">
+            <span class="step-num">2</span>
+            <span>Scale</span>
+          </div>
+          <div class="step-indicator" id="step-ind-3">
+            <span class="step-num">3</span>
+            <span>Challenges</span>
+          </div>
+          <div class="step-indicator" id="step-ind-4">
+            <span class="step-num">4</span>
+            <span>Stack Result</span>
+          </div>
+        </div>
+
+        <div class="wizard-body">
+          <!-- Step 1: Industry -->
+          <div class="wizard-step active" id="wizard-step-1">
+            <h3 class="wizard-title">Select your industry vertical</h3>
+            <p class="wizard-subtitle">This helps Pangea select standard SaaS presets and compliance modules configured for your market.</p>
+            
+            <div class="wizard-options-grid">
+              <div class="option-card" data-val="retail" data-step="1">
+                <div class="option-icon">🏪</div>
+                <div class="option-title">Retail & E-commerce</div>
+              </div>
+              <div class="option-card" data-val="operations" data-step="1">
+                <div class="option-icon">🚚</div>
+                <div class="option-title">Logistics & Operations</div>
+              </div>
+              <div class="option-card" data-val="finance" data-step="1">
+                <div class="option-icon">💳</div>
+                <div class="option-title">Finance & Fintech</div>
+              </div>
+              <div class="option-card" data-val="services" data-step="1">
+                <div class="option-icon">💼</div>
+                <div class="option-title">Professional Services</div>
+              </div>
+              <div class="option-card" data-val="hospitality" data-step="1">
+                <div class="option-icon">🏨</div>
+                <div class="option-title">Hospitality & Leisure</div>
+              </div>
+              <div class="option-card" data-val="education" data-step="1">
+                <div class="option-icon">🎓</div>
+                <div class="option-title">Education & E-Learning</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Scale -->
+          <div class="wizard-step" id="wizard-step-2">
+            <h3 class="wizard-title">Scale of your operations</h3>
+            <p class="wizard-subtitle">We adapt configurations based on team size, database volume, and system throughput limits.</p>
+            
+            <div class="wizard-options-grid">
+              <div class="option-card" data-val="micro" data-step="2">
+                <div class="option-icon">🌱</div>
+                <div class="option-title">1 - 10 employees</div>
+              </div>
+              <div class="option-card" data-val="mid" data-step="2">
+                <div class="option-icon">🌳</div>
+                <div class="option-title">11 - 50 employees</div>
+              </div>
+              <div class="option-card" data-val="large" data-step="2">
+                <div class="option-icon">🏢</div>
+                <div class="option-title">51 - 250 employees</div>
+              </div>
+              <div class="option-card" data-val="enterprise" data-step="2">
+                <div class="option-icon">🚀</div>
+                <div class="option-title">250+ employees</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Pain Points -->
+          <div class="wizard-step" id="wizard-step-3">
+            <h3 class="wizard-title">Select your top operational challenges</h3>
+            <p class="wizard-subtitle">Pick all that apply. Our wizard maps these directly to module activations. (Select at least one)</p>
+            
+            <div class="wizard-options-grid" style="grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));">
+              <div class="option-card" data-val="crm_challenge" data-step="3">
+                <div class="option-icon">🤝</div>
+                <div class="option-title">Acquiring & retaining clients</div>
+              </div>
+              <div class="option-card" data-val="ledger_challenge" data-step="3">
+                <div class="option-icon">💰</div>
+                <div class="option-title">Invoicing & payroll delay</div>
+              </div>
+              <div class="option-card" data-val="flow_challenge" data-step="3">
+                <div class="option-icon">⚙️</div>
+                <div class="option-title">Stockouts & delivery delays</div>
+              </div>
+              <div class="option-card" data-val="insight_challenge" data-step="3">
+                <div class="option-icon">📊</div>
+                <div class="option-title">Scattered reports & bad data</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: Results (Dynamic HTML outputted via JS) -->
+          <div class="wizard-step" id="wizard-step-4">
+            <div class="recommendation-result">
+              <div>
+                <h3 class="wizard-title" style="color: var(--primary);">Your Custom Pangea SaaS Stack is Ready</h3>
+                <p class="wizard-subtitle" style="margin-bottom: 12px;">Based on your inputs, we recommend the following integrated suite to automate your operations.</p>
+              </div>
+
+              <div class="stack-preview">
+                <!-- Recommended Items list -->
+                <div class="stack-list" id="wizard-recommended-list">
+                  <!-- JS inserts here -->
+                </div>
+
+                <!-- KPI / ROI Box -->
+                <div class="metrics-breakdown">
+                  <div class="metric-row">
+                    <span class="metric-label">Estimated Stack Cost</span>
+                    <div class="metric-val" id="wizard-est-price">$0/mo</div>
+                  </div>
+                  <div class="metric-row">
+                    <span class="metric-label">Projected Productivity Gain</span>
+                    <div class="metric-val" style="color: var(--success);" id="wizard-est-roi">+0%</div>
+                  </div>
+                  <div class="metric-row">
+                    <span class="metric-label">Implementation Timeline</span>
+                    <div class="metric-val" style="color: var(--secondary);" id="wizard-est-timeline">Instant</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wizard Navigation footer -->
+        <div class="wizard-footer">
+          <button class="btn btn-secondary" id="wizard-btn-prev" style="visibility: hidden;">Back</button>
+          <span style="font-size: 0.82rem; color: var(--text-muted); font-weight: 700;" id="wizard-step-text">Step 1 of 3</span>
+          <button class="btn btn-primary" id="wizard-btn-next">Next Step</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Dashboard Simulation Area -->
+  <section id="simulator">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Live Product Walkthrough</span>
+        <h2>Experience Pangea <span class="text-editorial-italic">in Real-Time</span></h2>
+        <p>Interact with our simulated console widget. Toggle tabs below to watch how Pangea updates analytical datasets and business controls.</p>
+      </div>
+
+      <!-- Simulation Tabs -->
+      <div class="sim-tabs-container reveal">
+        <div class="sim-tabs">
+          <button class="sim-tab-btn active" data-sim="sales">Sales & CRM</button>
+          <button class="sim-tab-btn" data-sim="ops">Operations & ERP</button>
+          <button class="sim-tab-btn" data-sim="analytics">Analytics & BI</button>
+        </div>
+      </div>
+
+      <!-- Sim Console Window -->
+      <div class="sim-window reveal">
+        <div class="sim-header">
+          <div class="sim-window-actions">
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+          </div>
+          <div class="sim-window-title" id="sim-panel-title">Sales Pipeline Control Center</div>
+          <div style="font-size: 0.72rem; color: var(--text-muted); font-weight: 700; display: flex; align-items: center; gap: 8px;">
+            <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--success);"></span>
+            Live Mock System
+          </div>
+        </div>
+
+        <div class="sim-body" id="sim-body-content">
+          <!-- Live metrics cards -->
+          <div class="sim-stats-grid">
+            <div class="sim-stat-card">
+              <span class="label" id="stat-label-1">Total Deals Opened</span>
+              <div class="value" id="stat-val-1">1,248</div>
+              <span class="trend up" id="stat-trend-1">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                +14.2% vs last month
+              </span>
+            </div>
+
+            <div class="sim-stat-card">
+              <span class="label" id="stat-label-2">Conversion Ratio</span>
+              <div class="value" id="stat-val-2">24.6%</div>
+              <span class="trend up" id="stat-trend-2">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                +2.4% vs last week
+              </span>
+            </div>
+
+            <div class="sim-stat-card">
+              <span class="label" id="stat-label-3">Average Deal Value</span>
+              <div class="value" id="stat-val-3">$14,250</div>
+              <span class="trend down" id="stat-trend-3">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg>
+                -0.8% variance
+              </span>
+            </div>
+          </div>
+
+          <!-- Dynamic SVG/CSS Chart Widget -->
+          <div class="sim-chart-wrapper">
+            <div class="chart-header-row">
+              <h4 style="font-size: 0.85rem; font-family: var(--font-sans);" id="sim-chart-title">Quarterly Funnel Pipeline Velocity</h4>
+              <div class="chart-legend">
+                <div class="legend-item">
+                  <span class="legend-color" style="background: var(--primary);"></span>
+                  <span id="legend-label-1">Inbound Leads</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-color" style="background: var(--secondary);"></span>
+                  <span id="legend-label-2">Qualified Opportunities</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart-canvas" id="sim-chart-bars">
+              <!-- Grid Background Lines -->
+              <div class="chart-canvas-grid-line" style="bottom: 25%;"></div>
+              <div class="chart-canvas-grid-line" style="bottom: 50%;"></div>
+              <div class="chart-canvas-grid-line" style="bottom: 75%;"></div>
+              
+              <div class="canvas-bar-group">
+                <div class="canvas-bar" style="height: 85%;" data-val="85"></div>
+                <div class="canvas-bar sub-bar" style="height: 55%;" data-val="55"></div>
+              </div>
+              <div class="canvas-bar-group">
+                <div class="canvas-bar" style="height: 70%;" data-val="70"></div>
+                <div class="canvas-bar sub-bar" style="height: 48%;" data-val="48"></div>
+              </div>
+              <div class="canvas-bar-group">
+                <div class="canvas-bar" style="height: 90%;" data-val="90"></div>
+                <div class="canvas-bar sub-bar" style="height: 65%;" data-val="65"></div>
+              </div>
+              <div class="canvas-bar-group">
+                <div class="canvas-bar" style="height: 60%;" data-val="60"></div>
+                <div class="canvas-bar sub-bar" style="height: 40%;" data-val="40"></div>
+              </div>
+              <div class="canvas-bar-group">
+                <div class="canvas-bar" style="height: 80%;" data-val="80"></div>
+                <div class="canvas-bar sub-bar" style="height: 50%;" data-val="50"></div>
+              </div>
+            </div>
+
+            <div class="chart-x-axis" id="sim-chart-x-axis">
+              <span>Segment A</span>
+              <span>Segment B</span>
+              <span>Segment C</span>
+              <span>Segment D</span>
+              <span>Segment E</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Cost & Pricing Calculator Section -->
+  <section id="calculator">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Pricing Plans</span>
+        <h2>Flexible Cost <span class="text-editorial-italic">Calculator</span></h2>
+        <p>Estimate quote configurations tailored to your team capacity and active modular integrations.</p>
+      </div>
+
+      <div class="calculator-grid reveal">
+        <!-- Interactive Controls -->
+        <div class="glass-card bento-card calc-controls">
+          <!-- Step 1: User slider -->
+          <div class="control-group">
+            <div class="control-label">
+              <span>Active User Seats</span>
+              <span class="value-badge" id="calc-seats-badge">5 Seats</span>
+            </div>
+            <input type="range" class="range-slider" id="calc-seats-slider" min="1" max="250" value="5">
+            <div style="display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--text-muted); font-weight: bold;">
+              <span>1 Seat</span>
+              <span>100 Seats</span>
+              <span>250+ Seats</span>
+            </div>
+          </div>
+
+          <!-- Step 2: Billing Toggle -->
+          <div class="control-group">
+            <div class="control-label">Billing cycle</div>
+            <div>
+              <div class="billing-toggle-container">
+                <span class="toggle-label active" id="billing-toggle-monthly" data-freq="monthly">Monthly Billing</span>
+                <span class="toggle-label" id="billing-toggle-annual" data-freq="annual">Annual Billing</span>
+              </div>
+              <span class="toggle-discount" style="margin-left: 12px;">(Save 20% on Annual)</span>
+            </div>
+          </div>
+
+          <!-- Step 3: Modules checkboxes -->
+          <div class="control-group">
+            <div class="control-label">Choose SaaS Modules</div>
+            <div class="modules-checklist">
+              <div class="module-checkbox selected" data-module="crm" data-price="24">
+                <div class="checkbox-left">
+                  <span class="checkbox-custom">✓</span>
+                  <div>
+                    <div class="checkbox-label">Pangea CRM</div>
+                    <div class="checkbox-desc">Customer tracking & pipeline reports</div>
+                  </div>
+                </div>
+                <div class="checkbox-price">$24/mo</div>
+              </div>
+
+              <div class="module-checkbox" data-module="ledger" data-price="39">
+                <div class="checkbox-left">
+                  <span class="checkbox-custom">✓</span>
+                  <div>
+                    <div class="checkbox-label">Pangea Ledger</div>
+                    <div class="checkbox-desc">Automated invoicing & balances sheets</div>
+                  </div>
+                </div>
+                <div class="checkbox-price">$39/mo</div>
+              </div>
+
+              <div class="module-checkbox" data-module="flow" data-price="89">
+                <div class="checkbox-left">
+                  <span class="checkbox-custom">✓</span>
+                  <div>
+                    <div class="checkbox-label">Pangea Flow (ERP)</div>
+                    <div class="checkbox-desc">Warehouse stocking & distribution routes</div>
+                  </div>
+                </div>
+                <div class="checkbox-price">$89/mo</div>
+              </div>
+
+              <div class="module-checkbox" data-module="insight" data-price="49">
+                <div class="checkbox-left">
+                  <span class="checkbox-custom">✓</span>
+                  <div>
+                    <div class="checkbox-label">Pangea Insight (BI)</div>
+                    <div class="checkbox-desc">Aggregated cross-app analytics logs</div>
+                  </div>
+                </div>
+                <div class="checkbox-price">$49/mo</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calculated Invoice Output -->
+        <div class="glass-card bento-card calc-output">
+          <div class="bill-summary">
+            <div class="bill-header">
+              <span class="badge badge-secondary" style="font-size: 0.72rem;">Estimated Quote</span>
+              <div class="bill-price-display">
+                <span class="price-main" id="calc-total-display">$0</span>
+                <span class="price-period" id="calc-period-label">/ month</span>
+              </div>
+            </div>
+
+            <ul class="bill-details" id="calc-bill-details">
+              <!-- JS generates billing lines here -->
+            </ul>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 24px;">
+            <div class="savings-tag" id="calc-savings-badge" style="display: none;">
+              Annual Discount Applied: Save $0/year!
+            </div>
+            <a href="#contact" class="btn btn-primary btn-lg" style="width: 100%;" id="btn-calc-cta">Confirm Quote & Book Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Testimonials Success Stories Section -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Success Stories</span>
+        <h2>Trusted by Modern <span class="text-editorial-italic">Organizations</span></h2>
+        <p>See how companies have integrated Pangea SaaS platforms to consolidate reports and increase logistics outputs.</p>
+      </div>
+
+      <!-- Testimonial Slider Wrapper -->
+      <div class="testimonials-carousel-container reveal">
+        <div class="testimonials-slider" id="testimonials-slider">
+          
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active" data-slide="0">
+            <div class="glass-card testimonial-content-card">
+              <span class="quote-icon">“</span>
+              <div>
+                <div class="rating">★★★★★</div>
+                <blockquote class="quote-text">
+                  “Integrating Pangea Flow ERP consolidated our multi-site distribution assets. We reduced routing timelines by 42% in the first quarter, replacing legacy tracking sheets with a clean, synchronized logs dashboard.”
+                </blockquote>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">MV</div>
+                <div class="author-info">
+                  <h4>Marcus Vance</h4>
+                  <p>VP of Logistics, Apex Freight Group</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide" data-slide="1">
+            <div class="glass-card testimonial-content-card">
+              <span class="quote-icon">“</span>
+              <div>
+                <div class="rating">★★★★★</div>
+                <blockquote class="quote-text">
+                  “We migrated 18 retail branches off legacy software onto Pangea CRM and Ledger. Automated accounts reconciliations compile in minutes instead of days, and team sync takes under 15 minutes of training.”
+                </blockquote>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="color: var(--secondary);">SL</div>
+                <div class="author-info">
+                  <h4>Sarah Lindqvist</h4>
+                  <p>Chief Technology Officer, Nordica Retail Group</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide" data-slide="2">
+            <div class="glass-card testimonial-content-card">
+              <span class="quote-icon">“</span>
+              <div>
+                <div class="rating">★★★★★</div>
+                <blockquote class="quote-text">
+                  “Pangea CRM and Insight BI integrated smoothly into our financial advisory systems. Lead-scoring automation identifies target clients, increasing average contract valuations by 22%.”
+                </blockquote>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="color: var(--accent);">JP</div>
+                <div class="author-info">
+                  <h4>James Park</h4>
+                  <p>Managing Director, Catalyst advisory Group</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Carousel navigation -->
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="carousel-prev-btn" aria-label="Previous Slide">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="carousel-dots" id="carousel-dots-wrapper">
+            <span class="carousel-dot active" data-goto="0"></span>
+            <span class="carousel-dot" data-goto="1"></span>
+            <span class="carousel-dot" data-goto="2"></span>
+          </div>
+          <button class="carousel-btn" id="carousel-next-btn" aria-label="Next Slide">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Contact & Demo Booking Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-secondary">Get In Touch</span>
+        <h2>Schedule a Tailored <span class="text-editorial-italic">Walkthrough</span></h2>
+        <p>Book a system demonstration slot. Fill out your credentials, review the calendar, and confirm a consultation time.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Details panel -->
+        <div class="contact-info-col reveal">
+          <div>
+            <h3 style="font-size: 1.6rem; margin-bottom: 12px;">Discuss Custom Integrations</h3>
+            <p>Our solutions adapt to multi-jurisdiction architectures. Let's arrange discussions on standard integrations, customized API setups, SLA logs, and migration supports.</p>
+            
+            <div class="info-cards">
+              <div class="info-card">
+                <div class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="info-text">
+                  <h4>Email Support</h4>
+                  <p>yash.pathak.cs22@gmail.com</p>
+                </div>
+              </div>
+              
+              <div class="info-card">
+                <div class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="info-text">
+                  <h4>Global Hotline</h4>
+                  <p>+91 97202 71675</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="font-size: 0.8rem; color: var(--text-muted); font-weight: bold; margin-top: 24px;">
+            © 2026 Pangeaitsolutions Inc. Hosted in compliance with GDPR & SOC2 standards.
+          </div>
+        </div>
+
+        <!-- Glass booking widget form -->
+        <div class="glass-card bento-card booking-panel reveal" style="transition-delay: 0.08s;">
+          
+          <!-- Booking Step 1: User Info Form -->
+          <div class="booking-step active" id="booking-step-1">
+            <h3 style="font-size: 1.25rem; margin-bottom: 6px;">1. Professional Profile</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px;">Provide corporate information so we can assign an engineer matching your sector scope.</p>
+            
+            <form id="contact-details-form" onsubmit="event.preventDefault();">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="contact-name">Full Name</label>
+                  <input type="text" id="contact-name" class="form-input" placeholder="Sarah Connor" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Corporate Email</label>
+                  <input type="email" id="contact-email" class="form-input" placeholder="sarah@skynet.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-company">Company Name</label>
+                  <input type="text" id="contact-company" class="form-input" placeholder="Cyberdyne Systems" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-phone">Phone Number</label>
+                  <input type="tel" id="contact-phone" class="form-input" placeholder="+1 (555) 019-9000" required>
+                </div>
+                <div class="form-group form-group-full">
+                  <label for="contact-stack">Target SaaS Stack</label>
+                  <input type="text" id="contact-stack" class="form-input" placeholder="e.g. CRM, Ledger, Flow ERP" value="">
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;" id="btn-submit-profile">Choose Date & Time Slot</button>
+            </form>
+          </div>
+
+          <!-- Booking Step 2: Calendar Slot Selector -->
+          <div class="booking-step" id="booking-step-2">
+            <h3 style="font-size: 1.25rem; margin-bottom: 6px;">2. Pick a Demo Slot</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">Slots display in your local timezone limit.</p>
+            
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+              <!-- Calendar Widget -->
+              <div class="calendar-widget">
+                <div class="calendar-header">
+                  <h4 id="calendar-month-year">July 2026</h4>
+                  <span style="font-size: 0.72rem; color: var(--text-muted); font-weight: 700;">Mon - Fri Only</span>
+                </div>
+                
+                <div class="days-grid">
+                  <span class="day-name">Su</span>
+                  <span class="day-name">Mo</span>
+                  <span class="day-name">Tu</span>
+                  <span class="day-name">We</span>
+                  <span class="day-name">Th</span>
+                  <span class="day-name">Fr</span>
+                  <span class="day-name">Sa</span>
+                  
+                  <!-- Row 1 -->
+                  <span class="day-cell inactive">28</span>
+                  <span class="day-cell inactive">29</span>
+                  <span class="day-cell inactive">30</span>
+                  <span class="day-cell active-day" data-day="1">1</span>
+                  <span class="day-cell active-day" data-day="2">2</span>
+                  <span class="day-cell active-day" data-day="3">3</span>
+                  <span class="day-cell inactive">4</span>
+                  
+                  <!-- Row 2 -->
+                  <span class="day-cell inactive">5</span>
+                  <span class="day-cell active-day" data-day="6">6</span>
+                  <span class="day-cell active-day" data-day="7">7</span>
+                  <span class="day-cell active-day" data-day="8">8</span>
+                  <span class="day-cell active-day" data-day="9">9</span>
+                  <span class="day-cell active-day" data-day="10">10</span>
+                  <span class="day-cell inactive">11</span>
+                  
+                  <!-- Row 3 -->
+                  <span class="day-cell inactive">12</span>
+                  <span class="day-cell active-day" data-day="13">13</span>
+                  <span class="day-cell active-day" data-day="14">14</span>
+                  <span class="day-cell active-day" data-day="15">15</span>
+                  <span class="day-cell active-day" data-day="16">16</span>
+                  <span class="day-cell active-day" data-day="17">17</span>
+                  <span class="day-cell inactive">18</span>
+                </div>
+              </div>
+
+              <!-- Time Slot selector -->
+              <div class="slots-container">
+                <div class="slots-title" id="slot-container-heading">Available slots for Select Date</div>
+                <div class="slots-grid" id="slots-grid-container">
+                  <button class="slot-btn" data-slot="09:00 AM">09:00 AM</button>
+                  <button class="slot-btn" data-slot="11:30 AM">11:30 AM</button>
+                  <button class="slot-btn" data-slot="02:00 PM">02:00 PM</button>
+                  <button class="slot-btn" data-slot="04:30 PM">04:30 PM</button>
+                </div>
+              </div>
+              
+              <div style="display: flex; gap: 10px; margin-top: 10px;">
+                <button class="btn btn-secondary" style="flex: 1;" id="btn-back-to-profile">Edit Profile</button>
+                <button class="btn btn-primary btn-disabled" style="flex: 1.5;" id="btn-finalize-booking" disabled>Confirm Booking</button>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Modal Success Dialog -->
+  <div class="modal-overlay" id="booking-modal-overlay">
+    <div class="modal-container">
+      <div class="glass-card bento-card modal-content">
+        <div class="success-icon-wrap">✓</div>
+        <h3>Demonstration Confirmed</h3>
+        <p style="color: var(--text-secondary); font-size: 0.88rem;">An invitation calendar slot and meeting link have been dispatched to your corporate email.</p>
+        
+        <div class="booking-summary-box">
+          <div class="booking-summary-row">
+            <span class="label">Representative:</span>
+            <span class="val" id="modal-summary-name">Sarah Connor</span>
+          </div>
+          <div class="booking-summary-row">
+            <span class="label">Company:</span>
+            <span class="val" id="modal-summary-company">Cyberdyne Systems</span>
+          </div>
+          <div class="booking-summary-row">
+            <span class="label">Reserved Date:</span>
+            <span class="val" id="modal-summary-date">July 8, 2026</span>
+          </div>
+          <div class="booking-summary-row">
+            <span class="label">Time (Local):</span>
+            <span class="val" id="modal-summary-slot">11:30 AM</span>
+          </div>
+          <div class="booking-summary-row" style="flex-direction: column; border-top: 1px solid var(--border-light); padding-top: 8px; margin-top: 4px;">
+            <span class="label" style="margin-bottom: 2px;">Configured SaaS Stack:</span>
+            <span class="val" id="modal-summary-stack" style="color: var(--secondary);">CRM, Ledger, Flow ERP</span>
+          </div>
+        </div>
+        
+        <button class="btn btn-primary" style="width: 100%;" id="btn-close-modal">Back to Home</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-col">
+          <a href="#" class="logo">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="var(--text-main)" stroke-width="2" />
+              <path d="M12 16C12 13.7909 13.7909 12 16 12C18.2091 12 20 13.7909 20 16" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" />
+              <path d="M9 20C9 16.134 12.134 13 16 13C19.866 13 23 16.134 23 20" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" />
+              <circle cx="16" cy="16" r="2.5" fill="var(--text-main)" />
+            </svg>
+            <span>Pangea<span style="color: var(--secondary); font-style: italic;">it</span>solutions</span>
+          </a>
+          <p>Next-generation software engines enabling universal system automation across industries and scales.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn">LN</a>
+            <a href="#" class="social-btn" aria-label="Twitter">TW</a>
+            <a href="#" class="social-btn" aria-label="GitHub">GH</a>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h4>SaaS Engine Suite</h4>
+          <ul class="footer-links">
+            <li><a href="#products">Pangea CRM</a></li>
+            <li><a href="#products">Pangea Ledger</a></li>
+            <li><a href="#products">Pangea Flow ERP</a></li>
+            <li><a href="#products">Pangea Insight BI</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Features</a></li>
+            <li><a href="#wizard">Stack Finder Wizard</a></li>
+            <li><a href="#calculator">Pricing Calculator</a></li>
+            <li><a href="#simulator">Live Walkthrough Widget</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="footer-col">
+          <h4>Stay Updated</h4>
+          <p>Get quarterly releases and tech stack guides directly to your inbox.</p>
+          <form class="newsletter-form" id="newsletter-form-elt" onsubmit="event.preventDefault(); alert('Subscribed to Newsletter!');">
+            <input type="email" class="newsletter-input" placeholder="your@email.com" required>
+            <button type="submit" class="newsletter-btn">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>© 2026 Pangeaitsolutions Inc. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">SOC2 Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
