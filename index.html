@@ -20,8 +20,18 @@
   <header id="header">
     <div class="container nav-container">
       <!-- Logo -->
-      <a href="#" class="logo" id="nav-logo">
-        <img src="logo.png" alt="Pangeaitsolutions Logo" style="height: 44px; border-radius: var(--radius-xs); object-fit: contain;">
+      <a href="#" class="logo" id="nav-logo" style="gap: 0;">
+        <div class="logo-circular-container">
+          <svg viewBox="0 0 100 100" class="logo-text-circle">
+            <path id="circlePath" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none" />
+            <text>
+              <textPath href="#circlePath" startOffset="0%">
+                PANGEAITSOLUTIONS • PANGEAITSOLUTIONS •
+              </textPath>
+            </text>
+          </svg>
+          <img src="logo.png" class="logo-center-img" alt="Pangea Logo">
+        </div>
       </a>
 
       <!-- Desktop Links -->
@@ -1012,8 +1022,18 @@
       <div class="footer-grid">
         <!-- Col 1 -->
         <div class="footer-col">
-          <a href="#" class="logo">
-            <img src="logo.png" alt="Pangeaitsolutions Logo" style="height: 44px; border-radius: var(--radius-xs); object-fit: contain;">
+          <a href="#" class="logo" style="gap: 0;">
+            <div class="logo-circular-container">
+              <svg viewBox="0 0 100 100" class="logo-text-circle">
+                <path id="circlePathFooter" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none" />
+                <text>
+                  <textPath href="#circlePathFooter" startOffset="0%">
+                    PANGEAITSOLUTIONS • PANGEAITSOLUTIONS •
+                  </textPath>
+                </text>
+              </svg>
+              <img src="logo.png" class="logo-center-img" alt="Pangea Logo">
+            </div>
           </a>
           <p>Next-generation software engines enabling universal system automation across industries and scales.</p>
           <div class="social-links">

@@ -339,6 +339,49 @@ header .nav-container {
   padding: 0 24px;
 }
 
+/* Rotating Circular Text Logo styles */
+.logo-circular-container {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.logo-text-circle {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  animation: spin-logo 20s infinite linear;
+}
+
+.logo-text-circle text {
+  fill: var(--text-main);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 8.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.17em;
+}
+
+.logo-center-img {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-surface);
+}
+
+@keyframes spin-logo {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
 .nav-container {
   display: flex;
   justify-content: space-between;
